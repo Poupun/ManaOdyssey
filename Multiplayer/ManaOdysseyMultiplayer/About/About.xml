@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Mana Odyssey - Multiplayer</name>
+  <author>Rimworld Multiplayer contributors</author>
+  <packageId>rimworldmultiplayer.manaodyssey</packageId>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <loadAfter><li>rimworld.multiplayer</li><li>JellyCreative.AManaOdyssey</li><li>Poupun.IsekaiDungeonsAddon</li></loadAfter>
+  <modDependencies>
+    <li><packageId>Rimworld.Multiplayer</packageId><displayName>Rimworld Multiplayer</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/3825809806</steamWorkshopUrl></li>
+  </modDependencies>
+  <description>Multiplayer compatibility add-on for Mana Odyssey and Isekai Dungeons (each optional: only the parts for the mods you have are installed). Mana Odyssey: Players' spell orders, Magic Tree learning, attunement and auto-cast/hide toggles go to the host, and the host's spell effects are shown on every player's game. Isekai Dungeons: treasure chest reels are shown to the players who control the pawn opening them, and any of them can take the prize, which the host rolls and gives.</description>
+</ModMetaData>

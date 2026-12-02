@@ -1,0 +1,7 @@
+{
+ "mod": "MANA ODYSSEY; ISEKAI DUNGEONS ADD-ON",
+ "workshop": "3846855664",
+ "status": "partial",
+ "covers": "Casting spells from players' games; steering and stopping held spells; Magic Tree learning, attunement, auto-cast and hide toggles; spell effects mirrored from the host to players, including moving, following and re-aimed effects and the host's cast circle once the order is given. Isekai Dungeons: treasure chest reels for the players who control the opener, prize rolled and given by the host.",
+ "missing": "The Spellforge (spells made at runtime). The host's circle while still aiming is shown on the host only. A player's chest reel names the prize by its item only (stuff, quality and runes are made by the host on award)."
+}
